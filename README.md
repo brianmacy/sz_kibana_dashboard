@@ -1,6 +1,6 @@
 # Senzing ELK Stack Deployment
 
-![CI](https://github.com/YOUR-ORG/sz_kibana_dashboard/workflows/CI/badge.svg)
+![CI](https://github.com/brianmacy/sz_kibana_dashboard/actions/workflows/ci.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
 ![Elasticsearch](https://img.shields.io/badge/elasticsearch-9.3.0-00BFB3.svg)
 ![Kibana](https://img.shields.io/badge/kibana-9.3.0-F04E98.svg)
@@ -107,7 +107,7 @@ docker compose version
 1. **Clone or download this repository**
 
    ```bash
-   git clone https://github.com/YOUR-ORG/sz_kibana_dashboard.git
+   git clone https://github.com/brianmacy/sz_kibana_dashboard.git
    cd sz_kibana_dashboard
    ```
 
