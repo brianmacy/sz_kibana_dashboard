@@ -68,4 +68,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Backup and restore procedures
 - Network security and firewall configuration examples
 
-[0.1.0]: https://github.com/YOUR-ORG/sz_kibana_dashboard/releases/tag/v0.1.0
+[0.1.0]: https://github.com/brianmacy/sz_kibana_dashboard/releases/tag/v0.1.0
